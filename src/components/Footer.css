@@ -1,0 +1,39 @@
+/* Footer Styling */
+footer {
+    background: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Social Media Icons */
+footer img {
+    width: 30px;
+    height: 30px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+footer img:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    footer {
+        font-size: 1rem;
+    }
+
+    footer img {
+        width: 25px;
+        height: 25px;
+    }
+}
+footer p{
+    color: black;
+    font-size: 20px;
+}

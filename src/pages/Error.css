@@ -1,0 +1,82 @@
+/* Error Page Styling */
+#error-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    background-color: #f8f9fa;
+    color: #333;
+    padding: 20px;
+  }
+  
+  /* Content Wrapper */
+  .content {
+    max-width: 600px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Header 404 */
+  .header {
+    font-size: 6rem;
+    font-weight: bold;
+    color: #ff4757;
+    margin-bottom: 10px;
+  }
+  
+  /* Subheading */
+  h4 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+  
+  /* Paragraph */
+  p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+  
+  /* Button Container */
+  .btns {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  /* Buttons */
+  .btns a {
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: 0.3s ease;
+  }
+  
+  .btns a:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 480px) {
+    .header {
+      font-size: 4rem;
+    }
+  
+    .btns {
+      flex-direction: column;
+    }
+  
+    .btns a {
+      width: 100%;
+      text-align: center;
+    }
+  }
+  

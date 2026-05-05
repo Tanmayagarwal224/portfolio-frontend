@@ -1,0 +1,14 @@
+
+/* Reset and Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-size: 62.5%;
+  background-color: rgb(191, 186, 193);
+  font-family: Arial, sans-serif;
+}
+

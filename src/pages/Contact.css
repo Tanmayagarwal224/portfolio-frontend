@@ -1,0 +1,157 @@
+/* Main Contact Section */
+
+#contact {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+
+.contact-container {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Heading */
+
+.contact-heading {
+  text-align: center;
+  font-size: 3rem;
+  color: white;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Contact Card */
+
+.contact-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  flex-wrap: wrap;
+}
+
+/* Left Side */
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.contact-info p {
+  color: #f1f1f1;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+/* Info Box */
+
+.info-box {
+  margin-top: 20px;
+}
+
+.info-box p{
+   font-size: 15px;
+}
+
+.info-box h1 {
+  color: #ffd369;
+  margin-bottom: 8px;
+}
+
+.info-box a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s;
+  word-break: break-word;
+  font-size: 15px;
+}
+
+.info-box a:hover {
+  color: #ffd369;
+}
+
+/* Contact Form */
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form h2 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+/* Form Inputs */
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+}
+
+/* Button */
+
+.contact-form button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #ffd369;
+  color: #1e1e2f;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: white;
+  transform: scale(1.03);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .contact-heading {
+    font-size: 2.2rem;
+  }
+
+  .contact-card {
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .contact-info h2,
+  .contact-form h2 {
+    font-size: 1.7rem;
+  }
+}

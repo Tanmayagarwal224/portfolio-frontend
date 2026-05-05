@@ -1,0 +1,66 @@
+.section-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 87vh;
+    text-align: center;
+    background-color: #f0eff3;
+
+  }
+  
+  
+  .hero-content h1 {
+    font-size: 3rem;
+    color: #9c5555;
+    margin-bottom: 1rem;
+  
+  }
+  
+  .hero-content p {
+    font-size: 2.5rem;
+    color: #555;
+    font-weight: bold; /* Making text bold */
+    margin-bottom: 1.5rem;
+  }
+  
+  .hero-content .btn-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  .hero-content .btn {
+    padding: 10px 20px;
+    font-size: 1.6rem;
+    border: 2px solid rgb(146, 177, 146);
+    background-color: #437744;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    text-decoration: none;
+    
+  }
+  
+  .hero-content .btn:hover {
+    background-color: #8c9c7a;
+  }
+  
+  /* Apply border-radius correctly */
+  .hero-image {
+    height: 400px;
+    display: flex;
+    margin: 100px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 50%; /* Apply border-radius to the wrapper */
+  }
+  
+  .hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px; /* Apply border-radius to the image */
+    object-fit: cover; /* Ensure image fits well inside the border */
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2); /* Optional: Adds depth */
+  }
+  

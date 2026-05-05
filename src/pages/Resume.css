@@ -1,0 +1,42 @@
+/* Resume.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .resume-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+  
+  .resume-container h1 {
+    color: #0d47a1;
+    font-size: 48px;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  }
+  
+  .resume-image {
+    width: 80%;
+    max-width: 1000px;
+    height: auto;
+    border-radius: 15px;
+    border: 2px solid #ddd;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    filter: contrast(110%) brightness(110%) saturate(120%);
+  }
+  
+  .resume-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  }
+  
